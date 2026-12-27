@@ -14,7 +14,8 @@ Twitch.tv bot that reads twitch chat via streamer.bot and tallies counters and d
 2. Download Streamerbot
 3. In Streamerbot, set up connections to OBS and Twitch
 4. Paste the Action Code
-4.5. Alternatively, copy the C# file directly.
+   
+4.5 Alternatively, copy the C# file directly.
 6. Open the C# subaction
 7. Find the variable called `path`
 8. Change the directory path to your desired location for the Data Folder
