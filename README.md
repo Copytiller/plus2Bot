@@ -1,5 +1,7 @@
 # +2 Bot
-A bot that interprets twitch chat messages via streamer.bot and tallies them in a folder on your desktop. Can also be used to display the total amount gained at the end of a stream.
+Twitch.tv bot that reads twitch chat via streamer.bot and tallies counters and display the total amount gained at the end of a stream.
+
++2 Bot will use a Data Folder that by default will writes to a variable called 'path.'
 
 ### Feature List
 - Counting floating point vs only integer values from chats.
@@ -13,7 +15,7 @@ A bot that interprets twitch chat messages via streamer.bot and tallies them in 
 3. In Streamerbot, set up connections to OBS and Twitch
 4. Paste the Action Code
 
-The bot by default will writes its data to a variable called 'path.'
+
 ## Relocating +2 Bot's Data Folder
 If you'd like to write change the directory where +2 Bot will store its tallies:
 1. Open the C# subaction
