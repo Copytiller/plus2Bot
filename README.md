@@ -13,7 +13,9 @@ A bot that interprets twitch chat messages via streamer.bot and tallies them in 
 3. In Streamerbot, set up connections to OBS and Twitch
 4. Paste the Action Code
 
-## Relocating the Document Folder
+The bot by default will writes its data to a variable called 'path.'
+## Relocating +2 Bot's Data Folder
+If you'd like to write change the directory where +2 Bot will store its tallies:
 1. Open the C# subaction
 2. Find the variable called `path`
 3. Change the directory path to the new location of the folder
